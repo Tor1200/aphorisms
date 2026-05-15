@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ka">
+    <head>
+        <meta charset="utf-8" />
+        <title>დაასრულე აფორიზმი</title>
+        <script src="./aphs.js"></script>
+        <script src="./index.js"></script>
+        <link rel="stylesheet" href="./style.css" />
+    </head>
+    <body>
+        <header hidden id="qcount">
+            <h1 id="qhead">0/30</h1>
+        </header>
+        <main>
+            <h1 style="font-size: 3em" id="banner">დაასრულე აფორიზმი</h1>
+            <h1 id="main">
+                <div id="beginning">დააჭირე ღილაკს</div>
+                <input
+                    oninput="processInput()"
+                    type="text"
+                    required
+                    id="txtin"
+                    maxlength="12"
+                    size="12"
+                />
+                <div id="ending" style="display: none"></div>
+            </h1>
+            <img
+                id="prize"
+                hidden
+                src="https://clipart-library.com/img/1878470.png"
+                width="500"
+            />
+            <div class="radios">
+                <div class="radio">
+                    <input type="radio" id="opt1" name="gameMode" checked />
+                    <label for="opt1">ვარიანტებით</label>
+                </div>
+                <div class="radio">
+                    <input type="radio" id="opt2" name="gameMode" />
+                    <label for="opt2">ვარიანტების გარეშე</label>
+                </div>
+            </div>
+            <div class="buttons">
+                <div class="bbs">
+                    <button id="but" onclick="check()" style="font-size: 1em">
+                        დაწყება
+                    </button>
+                    <a
+                        id="skipb"
+                        href="javascript:display()"
+                        style="font-size: 1em"
+                        >გადახტომა</a
+                    >
+                </div>
+            </div>
+        </main>
+        <footer>
+            <h2>პროგრამირება: თორნიკე მღებრიშვილი</h2>
+            <h2>იდეის ავტორი, აფორიზმების მოწოდება: მარიამ საური</h2>
+        </footer>
+    </body>
+</html>
